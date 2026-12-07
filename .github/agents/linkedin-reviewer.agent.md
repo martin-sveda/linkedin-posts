@@ -2,7 +2,7 @@
 name: LinkedIn Reviewer
 description: Reviews English or Czech LinkedIn posts and comments for technical credibility, reader value, and engineering manager voice.
 target: github-copilot
-tools: ['read', 'search']
+tools: ['read', 'search', 'edit']
 skills: ['linkedin-post-review']
 ---
 
